@@ -1,0 +1,7 @@
+{
+  "recordings": 104,
+  "segments": 5935,
+  "train_segments": 5368,
+  "validation_segments": 567,
+  "hours_total": 12.34
+}

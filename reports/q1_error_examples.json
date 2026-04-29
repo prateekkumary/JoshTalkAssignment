@@ -1,0 +1,76 @@
+{
+  "Lexical substitution or spelling variant": [
+    {
+      "reference": "गीज़ा में मौजूद ग्रेट पिरामिड सात अजूबा में से केवल एक है जो आज भी खड़ा है",
+      "prediction": "गीजा में मोजुद गरेट पिरामिड सात अजुबा में से केवल एक है जो आज भी खडा है",
+      "wer": 0.07142857142857142,
+      "reason": "Token count is stable, so the error is dominated by substitutions rather than insertions or deletions."
+    },
+    {
+      "reference": "मनोविज्ञान सहित विज्ञान के सभी मामलों पर अरस्तू के विचारों को स्वीकार किया जाता है",
+      "prediction": "मनोविज्यान सहित विज्यान कि सबही मामलों पर आरस्टू के विचारों को सुझिकार किया जाता है",
+      "wer": 0.1875,
+      "reason": "Token count is stable, so the error is dominated by substitutions rather than insertions or deletions."
+    }
+  ],
+  "Dropped function/content words": [
+    {
+      "reference": "वाहन को उसी दिन तकरीबन 1200 gmt के समय पर दुर्घटनास्थल से दूर ले जाया गया",
+      "prediction": "वाहन को उसी दिन तक्रीबन 1200 GmT के समेंपर दुरगतना स्थल से दूर लेजाया गया",
+      "wer": 0.2,
+      "reason": "Most surviving tokens match, but one or more words are missing entirely."
+    },
+    {
+      "reference": "यह ऑरोरा बोरेलिस को देखने का एक अच्छा अवसर प्रदान करता है क्योंकि आकाश में उस समय अंधकार सा ही रहेगा",
+      "prediction": "एहा औरोरा बोरेलिस को देकने का एक अज्छा अज्छर प्रदान करता है कि अकाश में उस समय अंधकार साही रहेग",
+      "wer": 0.2571428571428571,
+      "reason": "Most surviving tokens match, but one or more words are missing entirely."
+    },
+    {
+      "reference": "सावधान रहें कि कपड़े को बहुत गर्म न होने दें जो सिकुड़न का कारण बन सकता है या बहुत गरम होने पर जल सकता है।",
+      "prediction": " साबदान वही कि कपडे को बहुत गर्मना होने दे जो सिकुडन का कारन बन सकता है या बहुत गर्म होने पर जल सकता",
+      "wer": 0.2777777777777778,
+      "reason": "Most surviving tokens match, but one or more words are missing entirely."
+    },
+    {
+      "reference": "विखंडन बम इस सिद्धांत पर काम करता है कि कई प्रोटॉन और न्यूट्रॉन वाले एक नाभिक को एक साथ रखने के लिए ऊर्जा लगती है",
+      "prediction": "बिखहन्धन बम इस सिद्धान्त पर काम करता है कि कई प्रोटों और नुट्रों वाले एक नाभिक को एक साथ रकने",
+      "wer": 0.3409090909090909,
+      "reason": "Most surviving tokens match, but one or more words are missing entirely."
+    }
+  ],
+  "Insertion-heavy paraphrase": [
+    {
+      "reference": "इसे केमिकल का ph कहा जाता है आप लाल गोभी के जूस का इस्तेमाल करके एक संकेतक बना सकते हैं",
+      "prediction": "इसे कमिकल का पीज कहा जाता है आप लाल गोबी के जुस को इस्तमाल करके एक संके तक बना सकते है",
+      "wer": 0.22580645161290322,
+      "reason": "The hypothesis adds extra material relative to the reference, usually filler or hallucinated context."
+    },
+    {
+      "reference": "यह ऑरोरा बोरेलिस को देखने का एक अच्छा अवसर प्रदान करता है क्योंकि आकाश में उस समय अंधकार सा ही रहेगा",
+      "prediction": "ए आरुरा बोरेलिस को देकने का एक अच्छा अफसर परदान करता है किंकि अकाश में उस समें अंदकार साही रहेग",
+      "wer": 0.2857142857142857,
+      "reason": "The hypothesis adds extra material relative to the reference, usually filler or hallucinated context."
+    },
+    {
+      "reference": "हालांकि शेंगेन ज़ोन इस मामले में कुछ हद तक एक देश की तरह काम करता है",
+      "prediction": "हालाकी शेंगन जोन इस मामले में एक हाथ दक एक देश कितरा खाम करता है",
+      "wer": 0.32,
+      "reason": "The hypothesis adds extra material relative to the reference, usually filler or hallucinated context."
+    },
+    {
+      "reference": "मक्का के उत्तर में स्थित पहाड़ों में से एक के शीर्ष पर स्थित गुफा दुनिया के बाकी हिस्सों से पूरी तरह कटी हुई है",
+      "prediction": "मक्काके उद्धर मिस देख पहाडों में से एक के शीश्पस्टडगुफा दूनिया के बाकी हिस्सों से पुरी तरा",
+      "wer": 0.3902439024390244,
+      "reason": "The hypothesis adds extra material relative to the reference, usually filler or hallucinated context."
+    }
+  ],
+  "Code-switched English / loanword handling": [
+    {
+      "reference": "यह सेवा आमतौर पर शिपिंग कम्पनी इस्तेमाल करती है जिसमें विहार योग्य छोटे जहाज भी शामिल हैं इसके साथ ही वे अभियान जिनमें रिमोट डेटा और वौइस् सेवाओं की ज़रुरत पड़ती है",
+      "prediction": "जिज्जजजजजजजजजजजजजजजजजजजजजजजजजजजजजजजजजजजजजजजजजजजजज",
+      "wer": 0.967741935483871,
+      "reason": "The utterance contains English-origin vocabulary in Devanagari, which Whisper often spells inconsistently."
+    }
+  ]
+}

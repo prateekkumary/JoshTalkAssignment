@@ -1,0 +1,13 @@
+{
+  "source_manifest": "data/processed/q1_q2_segments.csv",
+  "output_manifest": "data/processed/q2_targeted_validation12.csv",
+  "split": "validation",
+  "max_duration": 12.0,
+  "selected_rows": 35,
+  "number_candidates": 12,
+  "english_candidates": 26,
+  "hours_total": 0.06658334593096499,
+  "exclude_redacted": true,
+  "skipped_redacted_rows": 19,
+  "selection_rule": "keep utterances where cleanup_prediction(reference) produces number replacements or English tags"
+}

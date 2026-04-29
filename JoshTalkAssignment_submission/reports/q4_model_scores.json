@@ -1,0 +1,32 @@
+[
+  {
+    "model": "Model H",
+    "standard_wer": 0.03300733496332518,
+    "lattice_wer": 0.02644064262643382
+  },
+  {
+    "model": "Model i",
+    "standard_wer": 0.02444987775061125,
+    "lattice_wer": 0.02444987775061125
+  },
+  {
+    "model": "Model k",
+    "standard_wer": 0.1332518337408313,
+    "lattice_wer": 0.1332518337408313
+  },
+  {
+    "model": "Model l",
+    "standard_wer": 0.09168704156479218,
+    "lattice_wer": 0.09168704156479218
+  },
+  {
+    "model": "Model m",
+    "standard_wer": 0.16136919315403422,
+    "lattice_wer": 0.16136919315403422
+  },
+  {
+    "model": "Model n",
+    "standard_wer": 0.1039119804400978,
+    "lattice_wer": 0.08804668320898701
+  }
+]

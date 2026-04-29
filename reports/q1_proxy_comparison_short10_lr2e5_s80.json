@@ -1,0 +1,6 @@
+{
+  "proxy_size": 64,
+  "baseline_proxy_wer": 0.5388219544846051,
+  "short4_proxy_wer": 0.5796519410977242,
+  "short10_lr2e5_s80_proxy_wer": 0.5190763052208835
+}

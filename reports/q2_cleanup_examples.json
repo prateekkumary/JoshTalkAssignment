@@ -1,0 +1,66 @@
+{
+  "improved_examples": [],
+  "worsened_examples": [],
+  "english_tag_examples": [
+    {
+      "reference": "दूसरा टॉपिक है",
+      "reference_number_normalized": "दूसरा टॉपिक है",
+      "raw_prediction": "अपने तोपिक हैं",
+      "number_normalized": "अपने तोपिक हैं",
+      "english_tagged": "अपने [EN]तोपिक[/EN] हैं",
+      "raw_wer": 1.0,
+      "number_norm_wer": 1.0,
+      "improved_by_number_norm": false,
+      "worsened_by_number_norm": false,
+      "replacements": []
+    },
+    {
+      "reference": "हुं हुं तो हम नेक्स्ट टॉपिक पढ़ते हैं क्या है नेक्स्ट टॉपिक",
+      "reference_number_normalized": "हुं हुं तो हम नेक्स्ट टॉपिक पढ़ते हैं क्या है नेक्स्ट टॉपिक",
+      "raw_prediction": "तो हम नेश तोपिक परते हैं क्या है नेश तोपिक",
+      "number_normalized": "तो हम नेश तोपिक परते हैं क्या है नेश तोपिक",
+      "english_tagged": "तो हम नेश [EN]तोपिक[/EN] परते हैं क्या है नेश [EN]तोपिक[/EN]",
+      "raw_wer": 0.5833333333333334,
+      "number_norm_wer": 0.5833333333333334,
+      "improved_by_number_norm": false,
+      "worsened_by_number_norm": false,
+      "replacements": []
+    },
+    {
+      "reference": "हाँ बिलकुल और नेक्स्ट टॉपिक है",
+      "reference_number_normalized": "हाँ बिलकुल और नेक्स्ट टॉपिक है",
+      "raw_prediction": "अग बलकोल और नेक्स ठापिक है",
+      "number_normalized": "अग बलकोल और नेक्स ठापिक है",
+      "english_tagged": "अग बलकोल और [EN]नेक्स[/EN] [EN]ठापिक[/EN] है",
+      "raw_wer": 0.6666666666666666,
+      "number_norm_wer": 0.6666666666666666,
+      "improved_by_number_norm": false,
+      "worsened_by_number_norm": false,
+      "replacements": []
+    },
+    {
+      "reference": "तो और कोई टॉपिक रह गयी है हाँ हाँ हाँ हाँ",
+      "reference_number_normalized": "तो और कोई टॉपिक रह गयी है हाँ हाँ हाँ हाँ",
+      "raw_prediction": "अर कोई तोपिक बगीं अग अग",
+      "number_normalized": "अर कोई तोपिक बगीं अग अग",
+      "english_tagged": "अर कोई [EN]तोपिक[/EN] बगीं अग अग",
+      "raw_wer": 0.9090909090909091,
+      "number_norm_wer": 0.9090909090909091,
+      "improved_by_number_norm": false,
+      "worsened_by_number_norm": false,
+      "replacements": []
+    },
+    {
+      "reference": "आप नॉर्मली ऐसे बात करो ना जैसे हम बात करते हैं कॉल पे।",
+      "reference_number_normalized": "आप नॉर्मली ऐसे बात करो ना जैसे हम बात करते हैं कॉल पे।",
+      "raw_prediction": "अप नोरमली यह से बात करों नहीं से हम बात करतें कोल पे",
+      "number_normalized": "अप नोरमली यह से बात करों नहीं से हम बात करतें कोल पे",
+      "english_tagged": "अप नोरमली यह से बात करों नहीं से हम बात करतें [EN]कोल[/EN] पे",
+      "raw_wer": 0.8461538461538461,
+      "number_norm_wer": 0.8461538461538461,
+      "improved_by_number_norm": false,
+      "worsened_by_number_norm": false,
+      "replacements": []
+    }
+  ]
+}

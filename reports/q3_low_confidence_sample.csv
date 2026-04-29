@@ -1,0 +1,51 @@
+word,normalized,label,confidence,reason,suggested_correction,zipf_hi,in_trusted_lexicon,trusted_frequency,ngram_score
+सूनासूना,सूनासूना,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",,0.0,False,0,-10.006545111171782
+लगबख,लगबख,incorrect spelling,low,"The form is rare and its character pattern is unusual, so it is likely a spelling error.",,0.0,False,0,-11.699623597630307
+फालो,फालो,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",फाइल,0.0,False,0,-9.300648636666466
+सेक्सुअली,सेक्सुअली,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",,0.0,False,0,-9.122887041009191
+अभीतक,अभीतक,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",अभी,0.0,False,0,-9.074236609945876
+सेंडविच,सेंडविच,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",,0.0,False,0,-9.404646577340506
+सुकू,सुकू,incorrect spelling,low,"The form looks suspicious and the nearest trusted candidate is `सुकून`, but evidence is not strong enough for high confidence.",सुकून,0.0,False,0,-10.219027272333353
+पाठो,पाठो,incorrect spelling,low,"The form looks suspicious and the nearest trusted candidate is `पाठ`, but evidence is not strong enough for high confidence.",पाठ,0.0,False,0,-10.763013385123646
+फील्डबैक,फील्डबैक,incorrect spelling,low,"The form looks suspicious and the nearest trusted candidate is `फीडबैक`, but evidence is not strong enough for high confidence.",फीडबैक,0.0,False,0,-10.311789996225594
+इठियास,इठियास,incorrect spelling,low,"The form is rare and its character pattern is unusual, so it is likely a spelling error.",,0.0,False,0,-10.264166368196962
+थमने,थमने,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",,3.37,False,0,-9.895479520841825
+कस्मेटिक,कस्मेटिक,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",,0.0,False,0,-9.36467859246466
+अफैर,अफैर,incorrect spelling,low,"The form is rare and its character pattern is unusual, so it is likely a spelling error.",अफसर,0.0,False,0,-11.3226989969945
+के_एफ_सी,के_एफ_सी,incorrect spelling,low,"The form is rare and its character pattern is unusual, so it is likely a spelling error.",,0.0,False,0,-11.464170284789477
+पूछिएगा,पूछिएगा,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",पूछा,0.0,False,0,-10.083359713401768
+एप्रिसिएट,एप्रिसिएट,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",,0.0,False,0,-9.67078614709818
+सैटिस्पेक्शन,सैटिस्पेक्शन,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",,0.0,False,0,-9.060379598949858
+मौस्टली,मौस्टली,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",मौसी,0.0,False,0,-9.247651553986463
+जगटन,जगटन,incorrect spelling,low,"The form is rare and its character pattern is unusual, so it is likely a spelling error.",जगना,0.0,False,0,-10.609433038084457
+बाटीया,बाटीया,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",,0.0,False,0,-9.701997207556206
+दूब,दूब,incorrect spelling,low,"The form looks suspicious and the nearest trusted candidate is `दू`, but evidence is not strong enough for high confidence.",दू,0.0,False,0,-10.40686136231995
+मेकशिफ्ट,मेकशिफ्ट,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",,0.0,False,0,-10.142299418851358
+नीचो,नीचो,incorrect spelling,low,"The form is rare and its character pattern is unusual, so it is likely a spelling error.",नीचे,0.0,False,0,-10.746150738401937
+अहः।,अहः।,incorrect spelling,low,"The form is rare and its character pattern is unusual, so it is likely a spelling error.",,0.0,False,0,-12.208541964605175
+अभिनेताएं,अभिनेताएं,incorrect spelling,low,"The form looks suspicious and the nearest trusted candidate is `अभिनेता`, but evidence is not strong enough for high confidence.",अभिनेता,0.0,False,0,-9.120744279534414
+बेल्ल,बेल्ल,incorrect spelling,low,"The form looks suspicious and the nearest trusted candidate is `बेल्ट`, but evidence is not strong enough for high confidence.",बेल्ट,0.0,False,0,-9.5796096576991
+टेकना,टेकना,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",टेक,0.0,False,0,-9.352854129733137
+बडोदरा।,बडोदरा।,incorrect spelling,low,"The form is rare and its character pattern is unusual, so it is likely a spelling error.",,0.0,False,0,-11.51810974950206
+डिसूजा,डिसूजा,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",,0.0,False,0,-10.097559824857202
+पाएँगी,पाएँगी,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",पाएगा,0.0,False,0,-9.424658469170685
+क्लीअरनस,क्लीअरनस,incorrect spelling,low,"The form is rare and its character pattern is unusual, so it is likely a spelling error.",,0.0,False,0,-11.047711915498613
+"नॉनवेज,",नॉनवेज,incorrect spelling,low,"The form is rare and its character pattern is unusual, so it is likely a spelling error.",नॉलेज,3.03,False,0,-10.75483632335281
+कंज्यूम,कंज्यूम,incorrect spelling,low,"The form looks suspicious and the nearest trusted candidate is `कंज्यूम`, but evidence is not strong enough for high confidence.",कंज्यूम,0.0,True,1,-9.343380858348336
+कैइसे,कैइसे,incorrect spelling,low,"The form looks suspicious and the nearest trusted candidate is `कैसे`, but evidence is not strong enough for high confidence.",कैसे,0.0,False,0,-9.588615968265271
+छुओगे,छुओगे,incorrect spelling,low,"The form is rare and its character pattern is unusual, so it is likely a spelling error.",,0.0,False,0,-10.767778780928488
+अक्कड़,अक्कड़,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",,0.0,False,0,-9.201627617505936
+कैंन,कैंन,incorrect spelling,low,"The form looks suspicious and the nearest trusted candidate is `कैन`, but evidence is not strong enough for high confidence.",कैन,0.0,False,0,-9.1215447676829
+मैथर्ड,मैथर्ड,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",मैथ्स,0.0,False,0,-9.627449768339828
+सोफ,सोफ,incorrect spelling,low,"The form looks suspicious and the nearest trusted candidate is `सो`, but evidence is not strong enough for high confidence.",सो,0.0,False,0,-11.165782826777383
+आदर्वाइज,आदर्वाइज,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",,0.0,False,0,-9.186550717999559
+कॉकरोचेज,कॉकरोचेज,incorrect spelling,low,"The form is rare and its character pattern is unusual, so it is likely a spelling error.",,0.0,False,0,-10.61758083656704
+डिनाय,डिनाय,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",डिजायर,0.0,False,0,-9.136389766126578
+गोरख,गोरख,incorrect spelling,low,"The form looks suspicious and the nearest trusted candidate is `गोर`, but evidence is not strong enough for high confidence.",गोर,3.28,False,0,-10.750388127980383
+अबत,अबत,incorrect spelling,low,"The form looks suspicious and the nearest trusted candidate is `अब`, but evidence is not strong enough for high confidence.",अब,0.0,False,0,-10.623858049526119
+कररे,कररे,incorrect spelling,low,"The form looks suspicious and the nearest trusted candidate is `करे`, but evidence is not strong enough for high confidence.",करे,0.0,False,0,-9.353144564773
+प्रणाउंस,प्रणाउंस,correct spelling,low,"The form follows plausible Hindi orthography, but it is rare and weakly supported.",,0.0,False,0,-9.357727935455157
+अचछी,अचछी,incorrect spelling,low,"The form looks suspicious and the nearest trusted candidate is `अच्छी`, but evidence is not strong enough for high confidence.",अच्छी,0.0,False,0,-10.491310009148446
+दुसया,दुसया,incorrect spelling,low,"The form looks suspicious and the nearest trusted candidate is `दुसरा`, but evidence is not strong enough for high confidence.",दुसरा,0.0,False,0,-10.349869190663195
+प्रोणेंस,प्रोणेंस,incorrect spelling,low,"The form looks suspicious and the nearest trusted candidate is `प्रोगेस`, but evidence is not strong enough for high confidence.",प्रोगेस,0.0,False,0,-9.6292427674808
+बॉइल,बॉइल,incorrect spelling,low,"The form looks suspicious and the nearest trusted candidate is `बॉल`, but evidence is not strong enough for high confidence.",बॉल,0.0,False,0,-11.431297393733722

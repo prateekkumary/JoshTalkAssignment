@@ -1,0 +1,8 @@
+{
+  "correct": 109888,
+  "incorrect": 67617,
+  "high_confidence": 36533,
+  "medium_confidence": 44685,
+  "low_confidence": 96287,
+  "unique_correct_spelled_words": 109888
+}

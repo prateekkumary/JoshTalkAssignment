@@ -1,0 +1,11 @@
+{
+  "utterances_total": 35,
+  "utterances_with_replacements": 1,
+  "improved": 0,
+  "worsened": 0,
+  "unchanged_after_change": 1,
+  "raw_wer": 0.9193083573487032,
+  "number_norm_wer": 0.9193083573487032,
+  "utterances_with_english_tags": 8,
+  "utterances_with_any_cleanup": 9
+}

@@ -1,0 +1,10 @@
+{
+  "baseline": {
+    "num_examples": 418,
+    "wer": 0.5008264462809917
+  },
+  "finetuned": {
+    "num_examples": 418,
+    "wer": 0.5782458011197014
+  }
+}
